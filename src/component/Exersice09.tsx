@@ -83,9 +83,7 @@ export const Exersice09 = () => {
             <button
               onClick={() => handleEdit(task.id)}
               style={{ marginRight: 8 }}
-            >
-              ✏️
-            </button>
+            ></button>
             <button onClick={() => handleDelete(task.id)}>🗑️</button>
           </li>
         ))}
